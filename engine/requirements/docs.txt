@@ -1,5 +1,5 @@
 deepspeed
-docutils==0.17.1
+docutils==0.23.1
 myst-parser
 opencv-python
 -e git+https://github.com/open-mmlab/pytorch_sphinx_theme.git#egg=pytorch_sphinx_theme
